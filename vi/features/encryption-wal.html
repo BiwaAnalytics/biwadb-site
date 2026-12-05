@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi" dir="ltr" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mã hóa AES-256-GCM &amp; WAL bền vững chuẩn ACID — Biwa DB</title>
+    <meta name="description" content="Mọi tài liệu, tệp đính kèm, chỉ mục và vector đều được mã hóa khi lưu trữ trong kho bền vững chuẩn ACID có giao dịch xuyên cơ sở dữ liệu." />
+    <link rel="canonical" href="https://biwadb.com/vi/features/encryption-wal" />
+    <link rel="alternate" hreflang="en" href="https://biwadb.com/features/encryption-wal" />
+    <link rel="alternate" hreflang="de" href="https://biwadb.com/de/features/encryption-wal" />
+    <link rel="alternate" hreflang="es" href="https://biwadb.com/es/features/encryption-wal" />
+    <link rel="alternate" hreflang="fr" href="https://biwadb.com/fr/features/encryption-wal" />
+    <link rel="alternate" hreflang="it" href="https://biwadb.com/it/features/encryption-wal" />
+    <link rel="alternate" hreflang="pt-BR" href="https://biwadb.com/pt/features/encryption-wal" />
+    <link rel="alternate" hreflang="ja" href="https://biwadb.com/ja/features/encryption-wal" />
+    <link rel="alternate" hreflang="ko" href="https://biwadb.com/ko/features/encryption-wal" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://biwadb.com/zh/features/encryption-wal" />
+    <link rel="alternate" hreflang="ar" href="https://biwadb.com/ar/features/encryption-wal" />
+    <link rel="alternate" hreflang="hi" href="https://biwadb.com/hi/features/encryption-wal" />
+    <link rel="alternate" hreflang="ru" href="https://biwadb.com/ru/features/encryption-wal" />
+    <link rel="alternate" hreflang="nl" href="https://biwadb.com/nl/features/encryption-wal" />
+    <link rel="alternate" hreflang="pl" href="https://biwadb.com/pl/features/encryption-wal" />
+    <link rel="alternate" hreflang="tr" href="https://biwadb.com/tr/features/encryption-wal" />
+    <link rel="alternate" hreflang="vi" href="https://biwadb.com/vi/features/encryption-wal" />
+    <link rel="alternate" hreflang="th" href="https://biwadb.com/th/features/encryption-wal" />
+    <link rel="alternate" hreflang="id" href="https://biwadb.com/id/features/encryption-wal" />
+    <link rel="alternate" hreflang="x-default" href="https://biwadb.com/features/encryption-wal" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://biwadb.com/vi/features/encryption-wal" />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:title" content="Mã hóa AES-256-GCM &amp; WAL bền vững chuẩn ACID — Biwa DB" />
+    <meta property="og:description" content="Mọi tài liệu, tệp đính kèm, chỉ mục và vector đều được mã hóa khi lưu trữ trong kho bền vững chuẩn ACID có giao dịch xuyên cơ sở dữ liệu." />
+    <meta property="og:image" content="https://biwadb.com/screenshots/hero-dark.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/assets/Navbar-nEghDmSy.js"></script>
+    <script type="module" crossorigin src="/assets/searchHighlight-DFXWX1A3.js"></script>
+    <script type="module" crossorigin src="/assets/features-z6paXSpF.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/Navbar-Bfd_doh1.css">
+  </head>
+  <body>
+    <div id="root" data-feature-slug="encryption-wal"></div>
+    <noscript><main style="max-width:760px;margin:48px auto;padding:0 20px;font-family:-apple-system,sans-serif;color:#f1f5f9;background:#040814"><h1>Mã hóa AES-256-GCM &amp; WAL bền vững chuẩn ACID</h1><p>Mọi tài liệu, tệp đính kèm, chỉ mục và vector đều được mã hóa khi lưu trữ trong kho bền vững chuẩn ACID có giao dịch xuyên cơ sở dữ liệu.</p><p>Bảo mật không phải tiện ích tùy chọn trong Biwa DB — mà chính là định dạng lưu trữ cốt lõi. Mọi cơ sở dữ liệu sử dụng Write-Ahead Log mã hóa bền vững chuẩn ACID (.biwa) có giao dịch xuyên cơ sở dữ liệu, chỉ mục tìm kiếm mã hóa (.biwa.idx) và tệp phụ vector mã hóa (.biwa.vec). Dữ liệu được niêm phong bằng AES-256-GCM sử dụng nonce theo từng khung và thẻ xác thực, chống giả mạo và vượt qua sự cố mất điện đột ngột một cách trọn vẹn.</p></main></noscript>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "211cddab941f4bd4ace7b5074bd33ddc"}'></script><!-- End Cloudflare Web Analytics -->
+  </body>
+</html>

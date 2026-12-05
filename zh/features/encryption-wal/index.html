@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" dir="ltr" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AES-256-GCM 加密与 ACID 持久 WAL — Biwa DB</title>
+    <meta name="description" content="每篇文档、附件、索引与向量均在支持跨数据库事务的 ACID 持久保管库中实现静态加密。" />
+    <link rel="canonical" href="https://biwadb.com/zh/features/encryption-wal" />
+    <link rel="alternate" hreflang="en" href="https://biwadb.com/features/encryption-wal" />
+    <link rel="alternate" hreflang="de" href="https://biwadb.com/de/features/encryption-wal" />
+    <link rel="alternate" hreflang="es" href="https://biwadb.com/es/features/encryption-wal" />
+    <link rel="alternate" hreflang="fr" href="https://biwadb.com/fr/features/encryption-wal" />
+    <link rel="alternate" hreflang="it" href="https://biwadb.com/it/features/encryption-wal" />
+    <link rel="alternate" hreflang="pt-BR" href="https://biwadb.com/pt/features/encryption-wal" />
+    <link rel="alternate" hreflang="ja" href="https://biwadb.com/ja/features/encryption-wal" />
+    <link rel="alternate" hreflang="ko" href="https://biwadb.com/ko/features/encryption-wal" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://biwadb.com/zh/features/encryption-wal" />
+    <link rel="alternate" hreflang="ar" href="https://biwadb.com/ar/features/encryption-wal" />
+    <link rel="alternate" hreflang="hi" href="https://biwadb.com/hi/features/encryption-wal" />
+    <link rel="alternate" hreflang="ru" href="https://biwadb.com/ru/features/encryption-wal" />
+    <link rel="alternate" hreflang="nl" href="https://biwadb.com/nl/features/encryption-wal" />
+    <link rel="alternate" hreflang="pl" href="https://biwadb.com/pl/features/encryption-wal" />
+    <link rel="alternate" hreflang="tr" href="https://biwadb.com/tr/features/encryption-wal" />
+    <link rel="alternate" hreflang="vi" href="https://biwadb.com/vi/features/encryption-wal" />
+    <link rel="alternate" hreflang="th" href="https://biwadb.com/th/features/encryption-wal" />
+    <link rel="alternate" hreflang="id" href="https://biwadb.com/id/features/encryption-wal" />
+    <link rel="alternate" hreflang="x-default" href="https://biwadb.com/features/encryption-wal" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://biwadb.com/zh/features/encryption-wal" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:title" content="AES-256-GCM 加密与 ACID 持久 WAL — Biwa DB" />
+    <meta property="og:description" content="每篇文档、附件、索引与向量均在支持跨数据库事务的 ACID 持久保管库中实现静态加密。" />
+    <meta property="og:image" content="https://biwadb.com/screenshots/hero-dark.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/assets/Navbar-nEghDmSy.js"></script>
+    <script type="module" crossorigin src="/assets/searchHighlight-DFXWX1A3.js"></script>
+    <script type="module" crossorigin src="/assets/features-z6paXSpF.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/Navbar-Bfd_doh1.css">
+  </head>
+  <body>
+    <div id="root" data-feature-slug="encryption-wal"></div>
+    <noscript><main style="max-width:760px;margin:48px auto;padding:0 20px;font-family:-apple-system,sans-serif;color:#f1f5f9;background:#040814"><h1>AES-256-GCM 加密与 ACID 持久 WAL</h1><p>每篇文档、附件、索引与向量均在支持跨数据库事务的 ACID 持久保管库中实现静态加密。</p><p>在 Biwa DB 中，安全不是可选插件，而是存储格式本身。每个数据库均采用支持跨数据库事务的 ACID 持久加密 Write-Ahead Log（.biwa）、加密搜索索引（.biwa.idx）及加密向量边车（.biwa.vec）。每帧数据都使用独立随机数（nonce）与认证标签进行 AES-256-GCM 封装，既防篡改又能在突发断电后完好无损。</p></main></noscript>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "211cddab941f4bd4ace7b5074bd33ddc"}'></script><!-- End Cloudflare Web Analytics -->
+  </body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AES-256-GCM 암호화 &amp; ACID 영속 WAL — Biwa DB</title>
+    <meta name="description" content="모든 문서, 첨부 파일, 인덱스 및 벡터가 교차 데이터베이스 트랜잭션을 지원하는 ACID 영속 볼트에 저장 시 암호화됩니다." />
+    <link rel="canonical" href="https://biwadb.com/ko/features/encryption-wal" />
+    <link rel="alternate" hreflang="en" href="https://biwadb.com/features/encryption-wal" />
+    <link rel="alternate" hreflang="de" href="https://biwadb.com/de/features/encryption-wal" />
+    <link rel="alternate" hreflang="es" href="https://biwadb.com/es/features/encryption-wal" />
+    <link rel="alternate" hreflang="fr" href="https://biwadb.com/fr/features/encryption-wal" />
+    <link rel="alternate" hreflang="it" href="https://biwadb.com/it/features/encryption-wal" />
+    <link rel="alternate" hreflang="pt-BR" href="https://biwadb.com/pt/features/encryption-wal" />
+    <link rel="alternate" hreflang="ja" href="https://biwadb.com/ja/features/encryption-wal" />
+    <link rel="alternate" hreflang="ko" href="https://biwadb.com/ko/features/encryption-wal" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://biwadb.com/zh/features/encryption-wal" />
+    <link rel="alternate" hreflang="ar" href="https://biwadb.com/ar/features/encryption-wal" />
+    <link rel="alternate" hreflang="hi" href="https://biwadb.com/hi/features/encryption-wal" />
+    <link rel="alternate" hreflang="ru" href="https://biwadb.com/ru/features/encryption-wal" />
+    <link rel="alternate" hreflang="nl" href="https://biwadb.com/nl/features/encryption-wal" />
+    <link rel="alternate" hreflang="pl" href="https://biwadb.com/pl/features/encryption-wal" />
+    <link rel="alternate" hreflang="tr" href="https://biwadb.com/tr/features/encryption-wal" />
+    <link rel="alternate" hreflang="vi" href="https://biwadb.com/vi/features/encryption-wal" />
+    <link rel="alternate" hreflang="th" href="https://biwadb.com/th/features/encryption-wal" />
+    <link rel="alternate" hreflang="id" href="https://biwadb.com/id/features/encryption-wal" />
+    <link rel="alternate" hreflang="x-default" href="https://biwadb.com/features/encryption-wal" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://biwadb.com/ko/features/encryption-wal" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:title" content="AES-256-GCM 암호화 &amp; ACID 영속 WAL — Biwa DB" />
+    <meta property="og:description" content="모든 문서, 첨부 파일, 인덱스 및 벡터가 교차 데이터베이스 트랜잭션을 지원하는 ACID 영속 볼트에 저장 시 암호화됩니다." />
+    <meta property="og:image" content="https://biwadb.com/screenshots/hero-dark.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/assets/Navbar-nEghDmSy.js"></script>
+    <script type="module" crossorigin src="/assets/searchHighlight-DFXWX1A3.js"></script>
+    <script type="module" crossorigin src="/assets/features-z6paXSpF.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/Navbar-Bfd_doh1.css">
+  </head>
+  <body>
+    <div id="root" data-feature-slug="encryption-wal"></div>
+    <noscript><main style="max-width:760px;margin:48px auto;padding:0 20px;font-family:-apple-system,sans-serif;color:#f1f5f9;background:#040814"><h1>AES-256-GCM 암호화 &amp; ACID 영속 WAL</h1><p>모든 문서, 첨부 파일, 인덱스 및 벡터가 교차 데이터베이스 트랜잭션을 지원하는 ACID 영속 볼트에 저장 시 암호화됩니다.</p><p>Biwa DB에서 보안은 선택적 플러그인이 아니라 스토리지 형식 그 자체입니다. 모든 데이터베이스는 교차 데이터베이스 트랜잭션을 지원하는 ACID 영속 암호화 Write-Ahead Log(.biwa), 암호화 검색 인덱스(.biwa.idx) 및 암호화 벡터 사이드카(.biwa.vec)를 사용합니다. 데이터는 프레임별 논스와 인증 태그를 적용한 AES-256-GCM으로 봉인되어 위변조를 방지하고 갑작스러운 정전에서도 안전하게 데이터를 보존합니다.</p></main></noscript>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "211cddab941f4bd4ace7b5074bd33ddc"}'></script><!-- End Cloudflare Web Analytics -->
+  </body>
+</html>
