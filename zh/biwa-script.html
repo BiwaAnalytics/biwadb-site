@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" dir="ltr" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://static.cloudflareinsights.com" crossorigin />
+    <title>脚本与搜索语言 (Biwa Script) — Biwa DB</title>
+    <meta name="description" content="完整的 Biwa Script 语言参考：搜索、字段、聚合、变量、交互式输入、控制流、导航、附件导出与事务。" />
+    <link rel="canonical" href="https://biwadb.com/zh/biwa-script" />
+    <link rel="alternate" hreflang="en" href="https://biwadb.com/biwa-script" />
+    <link rel="alternate" hreflang="de" href="https://biwadb.com/de/biwa-script" />
+    <link rel="alternate" hreflang="es" href="https://biwadb.com/es/biwa-script" />
+    <link rel="alternate" hreflang="fr" href="https://biwadb.com/fr/biwa-script" />
+    <link rel="alternate" hreflang="it" href="https://biwadb.com/it/biwa-script" />
+    <link rel="alternate" hreflang="pt-BR" href="https://biwadb.com/pt/biwa-script" />
+    <link rel="alternate" hreflang="ja" href="https://biwadb.com/ja/biwa-script" />
+    <link rel="alternate" hreflang="ko" href="https://biwadb.com/ko/biwa-script" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://biwadb.com/zh/biwa-script" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://biwadb.com/zh-hant/biwa-script" />
+    <link rel="alternate" hreflang="ar" href="https://biwadb.com/ar/biwa-script" />
+    <link rel="alternate" hreflang="hi" href="https://biwadb.com/hi/biwa-script" />
+    <link rel="alternate" hreflang="ru" href="https://biwadb.com/ru/biwa-script" />
+    <link rel="alternate" hreflang="nl" href="https://biwadb.com/nl/biwa-script" />
+    <link rel="alternate" hreflang="pl" href="https://biwadb.com/pl/biwa-script" />
+    <link rel="alternate" hreflang="tr" href="https://biwadb.com/tr/biwa-script" />
+    <link rel="alternate" hreflang="vi" href="https://biwadb.com/vi/biwa-script" />
+    <link rel="alternate" hreflang="th" href="https://biwadb.com/th/biwa-script" />
+    <link rel="alternate" hreflang="id" href="https://biwadb.com/id/biwa-script" />
+    <link rel="alternate" hreflang="he" href="https://biwadb.com/he/biwa-script" />
+    <link rel="alternate" hreflang="uk" href="https://biwadb.com/uk/biwa-script" />
+    <link rel="alternate" hreflang="sv" href="https://biwadb.com/sv/biwa-script" />
+    <link rel="alternate" hreflang="et" href="https://biwadb.com/et/biwa-script" />
+    <link rel="alternate" hreflang="bn" href="https://biwadb.com/bn/biwa-script" />
+    <link rel="alternate" hreflang="ur" href="https://biwadb.com/ur/biwa-script" />
+    <link rel="alternate" hreflang="pcm" href="https://biwadb.com/pcm/biwa-script" />
+    <link rel="alternate" hreflang="mr" href="https://biwadb.com/mr/biwa-script" />
+    <link rel="alternate" hreflang="te" href="https://biwadb.com/te/biwa-script" />
+    <link rel="alternate" hreflang="ha" href="https://biwadb.com/ha/biwa-script" />
+    <link rel="alternate" hreflang="pa" href="https://biwadb.com/pa/biwa-script" />
+    <link rel="alternate" hreflang="sw" href="https://biwadb.com/sw/biwa-script" />
+    <link rel="alternate" hreflang="tl" href="https://biwadb.com/tl/biwa-script" />
+    <link rel="alternate" hreflang="ta" href="https://biwadb.com/ta/biwa-script" />
+    <link rel="alternate" hreflang="fa" href="https://biwadb.com/fa/biwa-script" />
+    <link rel="alternate" hreflang="gu" href="https://biwadb.com/gu/biwa-script" />
+    <link rel="alternate" hreflang="ro" href="https://biwadb.com/ro/biwa-script" />
+    <link rel="alternate" hreflang="ceb" href="https://biwadb.com/ceb/biwa-script" />
+    <link rel="alternate" hreflang="or" href="https://biwadb.com/or/biwa-script" />
+    <link rel="alternate" hreflang="my" href="https://biwadb.com/my/biwa-script" />
+    <link rel="alternate" hreflang="zu" href="https://biwadb.com/zu/biwa-script" />
+    <link rel="alternate" hreflang="x-default" href="https://biwadb.com/biwa-script" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://biwadb.com/zh/biwa-script" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:title" content="脚本与搜索语言 (Biwa Script) — Biwa DB" />
+    <meta property="og:description" content="完整的 Biwa Script 语言参考：搜索、字段、聚合、变量、交互式输入、控制流、导航、附件导出与事务。" />
+    <meta property="og:image" content="https://biwadb.com/screenshots/hero-workspace-dark.png" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="脚本与搜索语言 (Biwa Script) — Biwa DB" />
+    <meta name="twitter:description" content="完整的 Biwa Script 语言参考：搜索、字段、聚合、变量、交互式输入、控制流、导航、附件导出与事务。" />
+    <meta name="twitter:image" content="https://biwadb.com/screenshots/hero-workspace-dark.png" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="/assets/biwaScript-CFXr0SFX.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/Navbar-cT0LDH5L.js">
+    <link rel="modulepreload" crossorigin href="/assets/searchHighlight-BClPx8U6.js">
+    <link rel="modulepreload" crossorigin href="/assets/BiwaQueryCode-DproDegg.js">
+    <link rel="stylesheet" crossorigin href="/assets/Navbar-D9j1bp4T.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript><main style="max-width:760px;margin:48px auto;padding:0 20px;font-family:-apple-system,sans-serif;color:#f1f5f9;background:#040814"><h1>Biwa Script — 脚本与搜索语言</h1><p>完整的 Biwa Script 语言参考：搜索、字段、聚合、变量、交互式输入、控制流、导航、附件导出与事务。</p></main></noscript>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "211cddab941f4bd4ace7b5074bd33ddc"}'></script><!-- End Cloudflare Web Analytics -->
+  </body>
+</html>
