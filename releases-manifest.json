@@ -1,0 +1,514 @@
+[
+  {
+    "tag_name": "v0.9.27",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2026-12-19T09:19:19Z",
+    "assets": [
+      {
+        "name": "biwa-db-0.9.27-1.aarch64.rpm",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.27/biwa-db-0.9.27-1.aarch64.rpm"
+      },
+      {
+        "name": "biwa-db-0.9.27-1.x86_64.rpm",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.27/biwa-db-0.9.27-1.x86_64.rpm"
+      },
+      {
+        "name": "biwa-db-server-0.9.27-1.aarch64.rpm",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.27/biwa-db-server-0.9.27-1.aarch64.rpm"
+      },
+      {
+        "name": "biwa-db-server-0.9.27-1.x86_64.rpm",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.27/biwa-db-server-0.9.27-1.x86_64.rpm"
+      },
+      {
+        "name": "biwa-db-server_0.9.27_amd64.deb",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.27/biwa-db-server_0.9.27_amd64.deb"
+      },
+      {
+        "name": "biwa-db-server_0.9.27_arm64.deb",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.27/biwa-db-server_0.9.27_arm64.deb"
+      },
+      {
+        "name": "biwa-db-server_0.9.27_linux-arm64.tar.gz",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.27/biwa-db-server_0.9.27_linux-arm64.tar.gz"
+      },
+      {
+        "name": "biwa-db-server_0.9.27_linux-x86_64.tar.gz",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.27/biwa-db-server_0.9.27_linux-x86_64.tar.gz"
+      },
+      {
+        "name": "biwa-db-server_0.9.27_macos-universal.pkg",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.27/biwa-db-server_0.9.27_macos-universal.pkg"
+      },
+      {
+        "name": "biwa-db-server_0.9.27_macos-universal.tar.gz",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.27/biwa-db-server_0.9.27_macos-universal.tar.gz"
+      },
+      {
+        "name": "biwa-db-server_0.9.27_windows-arm64-setup.exe",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.27/biwa-db-server_0.9.27_windows-arm64-setup.exe"
+      },
+      {
+        "name": "biwa-db-server_0.9.27_windows-arm64.zip",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.27/biwa-db-server_0.9.27_windows-arm64.zip"
+      },
+      {
+        "name": "biwa-db-server_0.9.27_windows-x64-setup.exe",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.27/biwa-db-server_0.9.27_windows-x64-setup.exe"
+      },
+      {
+        "name": "biwa-db-server_0.9.27_windows-x64.zip",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.27/biwa-db-server_0.9.27_windows-x64.zip"
+      },
+      {
+        "name": "biwa-db_0.9.27_amd64.deb",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.27/biwa-db_0.9.27_amd64.deb"
+      },
+      {
+        "name": "Biwa-DB_0.9.27_android-arm64.apk",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.27/Biwa-DB_0.9.27_android-arm64.apk"
+      },
+      {
+        "name": "Biwa-DB_0.9.27_android-universal.apk",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.27/Biwa-DB_0.9.27_android-universal.apk"
+      },
+      {
+        "name": "biwa-db_0.9.27_arm64.deb",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.27/biwa-db_0.9.27_arm64.deb"
+      },
+      {
+        "name": "Biwa-DB_0.9.27_macos-universal.dmg",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.27/Biwa-DB_0.9.27_macos-universal.dmg"
+      },
+      {
+        "name": "Biwa-DB_0.9.27_macos-universal.pkg",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.27/Biwa-DB_0.9.27_macos-universal.pkg"
+      },
+      {
+        "name": "Biwa-DB_0.9.27_windows-arm64-setup.exe",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.27/Biwa-DB_0.9.27_windows-arm64-setup.exe"
+      },
+      {
+        "name": "Biwa-DB_0.9.27_windows-x64-setup.exe",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.27/Biwa-DB_0.9.27_windows-x64-setup.exe"
+      },
+      {
+        "name": "biwa-web_0.9.27.tar.gz",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.27/biwa-web_0.9.27.tar.gz"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.27/SHA256SUMS.txt"
+      }
+    ]
+  },
+  {
+    "tag_name": "v0.9.26",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2026-12-17T21:33:16Z",
+    "assets": [
+      {
+        "name": "biwa-db-0.9.26-1.aarch64.rpm",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.26/biwa-db-0.9.26-1.aarch64.rpm"
+      },
+      {
+        "name": "biwa-db-0.9.26-1.x86_64.rpm",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.26/biwa-db-0.9.26-1.x86_64.rpm"
+      },
+      {
+        "name": "biwa-db-server-0.9.26-1.aarch64.rpm",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.26/biwa-db-server-0.9.26-1.aarch64.rpm"
+      },
+      {
+        "name": "biwa-db-server-0.9.26-1.x86_64.rpm",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.26/biwa-db-server-0.9.26-1.x86_64.rpm"
+      },
+      {
+        "name": "biwa-db-server_0.9.26_amd64.deb",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.26/biwa-db-server_0.9.26_amd64.deb"
+      },
+      {
+        "name": "biwa-db-server_0.9.26_arm64.deb",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.26/biwa-db-server_0.9.26_arm64.deb"
+      },
+      {
+        "name": "biwa-db-server_0.9.26_linux-arm64.tar.gz",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.26/biwa-db-server_0.9.26_linux-arm64.tar.gz"
+      },
+      {
+        "name": "biwa-db-server_0.9.26_linux-x86_64.tar.gz",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.26/biwa-db-server_0.9.26_linux-x86_64.tar.gz"
+      },
+      {
+        "name": "biwa-db-server_0.9.26_macos-universal.pkg",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.26/biwa-db-server_0.9.26_macos-universal.pkg"
+      },
+      {
+        "name": "biwa-db-server_0.9.26_macos-universal.tar.gz",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.26/biwa-db-server_0.9.26_macos-universal.tar.gz"
+      },
+      {
+        "name": "biwa-db-server_0.9.26_windows-arm64-setup.exe",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.26/biwa-db-server_0.9.26_windows-arm64-setup.exe"
+      },
+      {
+        "name": "biwa-db-server_0.9.26_windows-arm64.zip",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.26/biwa-db-server_0.9.26_windows-arm64.zip"
+      },
+      {
+        "name": "biwa-db-server_0.9.26_windows-x64-setup.exe",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.26/biwa-db-server_0.9.26_windows-x64-setup.exe"
+      },
+      {
+        "name": "biwa-db-server_0.9.26_windows-x64.zip",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.26/biwa-db-server_0.9.26_windows-x64.zip"
+      },
+      {
+        "name": "biwa-db_0.9.26_amd64.deb",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.26/biwa-db_0.9.26_amd64.deb"
+      },
+      {
+        "name": "Biwa-DB_0.9.26_android-arm64.apk",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.26/Biwa-DB_0.9.26_android-arm64.apk"
+      },
+      {
+        "name": "Biwa-DB_0.9.26_android-universal.apk",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.26/Biwa-DB_0.9.26_android-universal.apk"
+      },
+      {
+        "name": "biwa-db_0.9.26_arm64.deb",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.26/biwa-db_0.9.26_arm64.deb"
+      },
+      {
+        "name": "Biwa-DB_0.9.26_macos-universal.dmg",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.26/Biwa-DB_0.9.26_macos-universal.dmg"
+      },
+      {
+        "name": "Biwa-DB_0.9.26_macos-universal.pkg",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.26/Biwa-DB_0.9.26_macos-universal.pkg"
+      },
+      {
+        "name": "Biwa-DB_0.9.26_windows-arm64-setup.exe",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.26/Biwa-DB_0.9.26_windows-arm64-setup.exe"
+      },
+      {
+        "name": "Biwa-DB_0.9.26_windows-x64-setup.exe",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.26/Biwa-DB_0.9.26_windows-x64-setup.exe"
+      },
+      {
+        "name": "biwa-web_0.9.26.tar.gz",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.26/biwa-web_0.9.26.tar.gz"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.26/SHA256SUMS.txt"
+      }
+    ]
+  },
+  {
+    "tag_name": "v0.9.25",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2026-12-17T10:16:43Z",
+    "assets": [
+      {
+        "name": "biwa-db-0.9.25-1.aarch64.rpm",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.25/biwa-db-0.9.25-1.aarch64.rpm"
+      },
+      {
+        "name": "biwa-db-0.9.25-1.x86_64.rpm",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.25/biwa-db-0.9.25-1.x86_64.rpm"
+      },
+      {
+        "name": "biwa-db-server-0.9.25-1.aarch64.rpm",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.25/biwa-db-server-0.9.25-1.aarch64.rpm"
+      },
+      {
+        "name": "biwa-db-server-0.9.25-1.x86_64.rpm",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.25/biwa-db-server-0.9.25-1.x86_64.rpm"
+      },
+      {
+        "name": "biwa-db-server_0.9.25_amd64.deb",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.25/biwa-db-server_0.9.25_amd64.deb"
+      },
+      {
+        "name": "biwa-db-server_0.9.25_arm64.deb",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.25/biwa-db-server_0.9.25_arm64.deb"
+      },
+      {
+        "name": "biwa-db-server_0.9.25_linux-arm64.tar.gz",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.25/biwa-db-server_0.9.25_linux-arm64.tar.gz"
+      },
+      {
+        "name": "biwa-db-server_0.9.25_linux-x86_64.tar.gz",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.25/biwa-db-server_0.9.25_linux-x86_64.tar.gz"
+      },
+      {
+        "name": "biwa-db-server_0.9.25_macos-universal.pkg",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.25/biwa-db-server_0.9.25_macos-universal.pkg"
+      },
+      {
+        "name": "biwa-db-server_0.9.25_macos-universal.tar.gz",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.25/biwa-db-server_0.9.25_macos-universal.tar.gz"
+      },
+      {
+        "name": "biwa-db-server_0.9.25_windows-arm64-setup.exe",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.25/biwa-db-server_0.9.25_windows-arm64-setup.exe"
+      },
+      {
+        "name": "biwa-db-server_0.9.25_windows-arm64.zip",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.25/biwa-db-server_0.9.25_windows-arm64.zip"
+      },
+      {
+        "name": "biwa-db-server_0.9.25_windows-x64-setup.exe",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.25/biwa-db-server_0.9.25_windows-x64-setup.exe"
+      },
+      {
+        "name": "biwa-db-server_0.9.25_windows-x64.zip",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.25/biwa-db-server_0.9.25_windows-x64.zip"
+      },
+      {
+        "name": "biwa-db_0.9.25_amd64.deb",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.25/biwa-db_0.9.25_amd64.deb"
+      },
+      {
+        "name": "Biwa-DB_0.9.25_android-arm64.apk",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.25/Biwa-DB_0.9.25_android-arm64.apk"
+      },
+      {
+        "name": "Biwa-DB_0.9.25_android-universal.apk",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.25/Biwa-DB_0.9.25_android-universal.apk"
+      },
+      {
+        "name": "biwa-db_0.9.25_arm64.deb",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.25/biwa-db_0.9.25_arm64.deb"
+      },
+      {
+        "name": "Biwa-DB_0.9.25_macos-universal.dmg",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.25/Biwa-DB_0.9.25_macos-universal.dmg"
+      },
+      {
+        "name": "Biwa-DB_0.9.25_macos-universal.pkg",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.25/Biwa-DB_0.9.25_macos-universal.pkg"
+      },
+      {
+        "name": "Biwa-DB_0.9.25_windows-arm64-setup.exe",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.25/Biwa-DB_0.9.25_windows-arm64-setup.exe"
+      },
+      {
+        "name": "Biwa-DB_0.9.25_windows-x64-setup.exe",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.25/Biwa-DB_0.9.25_windows-x64-setup.exe"
+      },
+      {
+        "name": "biwa-web_0.9.25.tar.gz",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.25/biwa-web_0.9.25.tar.gz"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.25/SHA256SUMS.txt"
+      }
+    ]
+  },
+  {
+    "tag_name": "v0.9.24",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2026-12-16T08:16:53Z",
+    "assets": [
+      {
+        "name": "biwa-db-0.9.24-1.aarch64.rpm",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.24/biwa-db-0.9.24-1.aarch64.rpm"
+      },
+      {
+        "name": "biwa-db-0.9.24-1.x86_64.rpm",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.24/biwa-db-0.9.24-1.x86_64.rpm"
+      },
+      {
+        "name": "biwa-db-server-0.9.24-1.aarch64.rpm",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.24/biwa-db-server-0.9.24-1.aarch64.rpm"
+      },
+      {
+        "name": "biwa-db-server-0.9.24-1.x86_64.rpm",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.24/biwa-db-server-0.9.24-1.x86_64.rpm"
+      },
+      {
+        "name": "biwa-db-server_0.9.24_amd64.deb",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.24/biwa-db-server_0.9.24_amd64.deb"
+      },
+      {
+        "name": "biwa-db-server_0.9.24_arm64.deb",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.24/biwa-db-server_0.9.24_arm64.deb"
+      },
+      {
+        "name": "biwa-db-server_0.9.24_linux-arm64.tar.gz",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.24/biwa-db-server_0.9.24_linux-arm64.tar.gz"
+      },
+      {
+        "name": "biwa-db-server_0.9.24_linux-x86_64.tar.gz",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.24/biwa-db-server_0.9.24_linux-x86_64.tar.gz"
+      },
+      {
+        "name": "biwa-db-server_0.9.24_macos-universal.pkg",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.24/biwa-db-server_0.9.24_macos-universal.pkg"
+      },
+      {
+        "name": "biwa-db-server_0.9.24_macos-universal.tar.gz",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.24/biwa-db-server_0.9.24_macos-universal.tar.gz"
+      },
+      {
+        "name": "biwa-db-server_0.9.24_windows-arm64-setup.exe",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.24/biwa-db-server_0.9.24_windows-arm64-setup.exe"
+      },
+      {
+        "name": "biwa-db-server_0.9.24_windows-arm64.zip",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.24/biwa-db-server_0.9.24_windows-arm64.zip"
+      },
+      {
+        "name": "biwa-db-server_0.9.24_windows-x64-setup.exe",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.24/biwa-db-server_0.9.24_windows-x64-setup.exe"
+      },
+      {
+        "name": "biwa-db-server_0.9.24_windows-x64.zip",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.24/biwa-db-server_0.9.24_windows-x64.zip"
+      },
+      {
+        "name": "biwa-db_0.9.24_amd64.deb",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.24/biwa-db_0.9.24_amd64.deb"
+      },
+      {
+        "name": "Biwa-DB_0.9.24_android-arm64.apk",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.24/Biwa-DB_0.9.24_android-arm64.apk"
+      },
+      {
+        "name": "Biwa-DB_0.9.24_android-universal.apk",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.24/Biwa-DB_0.9.24_android-universal.apk"
+      },
+      {
+        "name": "biwa-db_0.9.24_arm64.deb",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.24/biwa-db_0.9.24_arm64.deb"
+      },
+      {
+        "name": "Biwa-DB_0.9.24_macos-universal.dmg",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.24/Biwa-DB_0.9.24_macos-universal.dmg"
+      },
+      {
+        "name": "Biwa-DB_0.9.24_macos-universal.pkg",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.24/Biwa-DB_0.9.24_macos-universal.pkg"
+      },
+      {
+        "name": "Biwa-DB_0.9.24_windows-arm64-setup.exe",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.24/Biwa-DB_0.9.24_windows-arm64-setup.exe"
+      },
+      {
+        "name": "Biwa-DB_0.9.24_windows-x64-setup.exe",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.24/Biwa-DB_0.9.24_windows-x64-setup.exe"
+      },
+      {
+        "name": "biwa-web_0.9.24.tar.gz",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.24/biwa-web_0.9.24.tar.gz"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.24/SHA256SUMS.txt"
+      }
+    ]
+  },
+  {
+    "tag_name": "v0.9.0",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2026-12-03T03:35:05Z",
+    "assets": [
+      {
+        "name": "biwa-db-0.9.0-1.aarch64.rpm",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.0/biwa-db-0.9.0-1.aarch64.rpm"
+      },
+      {
+        "name": "biwa-db-0.9.0-1.x86_64.rpm",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.0/biwa-db-0.9.0-1.x86_64.rpm"
+      },
+      {
+        "name": "biwa-db-server-0.9.0-1.aarch64.rpm",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.0/biwa-db-server-0.9.0-1.aarch64.rpm"
+      },
+      {
+        "name": "biwa-db-server-0.9.0-1.x86_64.rpm",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.0/biwa-db-server-0.9.0-1.x86_64.rpm"
+      },
+      {
+        "name": "biwa-db-server_0.9.0_amd64.deb",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.0/biwa-db-server_0.9.0_amd64.deb"
+      },
+      {
+        "name": "biwa-db-server_0.9.0_arm64.deb",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.0/biwa-db-server_0.9.0_arm64.deb"
+      },
+      {
+        "name": "biwa-db-server_0.9.0_linux-arm64.tar.gz",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.0/biwa-db-server_0.9.0_linux-arm64.tar.gz"
+      },
+      {
+        "name": "biwa-db-server_0.9.0_linux-x86_64.tar.gz",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.0/biwa-db-server_0.9.0_linux-x86_64.tar.gz"
+      },
+      {
+        "name": "biwa-db-server_0.9.0_macos-universal.pkg",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.0/biwa-db-server_0.9.0_macos-universal.pkg"
+      },
+      {
+        "name": "biwa-db-server_0.9.0_macos-universal.tar.gz",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.0/biwa-db-server_0.9.0_macos-universal.tar.gz"
+      },
+      {
+        "name": "biwa-db-server_0.9.0_windows-arm64-setup.exe",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.0/biwa-db-server_0.9.0_windows-arm64-setup.exe"
+      },
+      {
+        "name": "biwa-db-server_0.9.0_windows-arm64.zip",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.0/biwa-db-server_0.9.0_windows-arm64.zip"
+      },
+      {
+        "name": "biwa-db-server_0.9.0_windows-x64-setup.exe",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.0/biwa-db-server_0.9.0_windows-x64-setup.exe"
+      },
+      {
+        "name": "biwa-db-server_0.9.0_windows-x64.zip",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.0/biwa-db-server_0.9.0_windows-x64.zip"
+      },
+      {
+        "name": "biwa-db_0.9.0_amd64.deb",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.0/biwa-db_0.9.0_amd64.deb"
+      },
+      {
+        "name": "biwa-db_0.9.0_arm64.deb",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.0/biwa-db_0.9.0_arm64.deb"
+      },
+      {
+        "name": "Biwa-DB_0.9.0_macos-universal.dmg",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.0/Biwa-DB_0.9.0_macos-universal.dmg"
+      },
+      {
+        "name": "Biwa-DB_0.9.0_macos-universal.pkg",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.0/Biwa-DB_0.9.0_macos-universal.pkg"
+      },
+      {
+        "name": "Biwa-DB_0.9.0_windows-arm64-setup.exe",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.0/Biwa-DB_0.9.0_windows-arm64-setup.exe"
+      },
+      {
+        "name": "Biwa-DB_0.9.0_windows-x64-setup.exe",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.0/Biwa-DB_0.9.0_windows-x64-setup.exe"
+      },
+      {
+        "name": "biwa-web_0.9.0.tar.gz",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.0/biwa-web_0.9.0.tar.gz"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "browser_download_url": "https://github.com/BiwaAnalytics/biwa-db-releases/releases/download/v0.9.0/SHA256SUMS.txt"
+      }
+    ]
+  }
+]
