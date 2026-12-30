@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://static.cloudflareinsights.com" crossorigin />
+    <title>Biwa DB と Obsidian の比較：メモの暗号化とフィールド</title>
+    <meta name="description" content="Obsidian はメモをプレーンテキストの Markdown ファイルとして保存します。Biwa DB は端末上でメモを暗号化し、メモの中のフィールドを名前、日付、金額で検索します。" />
+    <link rel="canonical" href="https://biwadb.com/ja/vs/obsidian" />
+    <link rel="alternate" hreflang="en" href="https://biwadb.com/vs/obsidian" />
+    <link rel="alternate" hreflang="de" href="https://biwadb.com/de/vs/obsidian" />
+    <link rel="alternate" hreflang="es" href="https://biwadb.com/es/vs/obsidian" />
+    <link rel="alternate" hreflang="fr" href="https://biwadb.com/fr/vs/obsidian" />
+    <link rel="alternate" hreflang="it" href="https://biwadb.com/it/vs/obsidian" />
+    <link rel="alternate" hreflang="pt-BR" href="https://biwadb.com/pt/vs/obsidian" />
+    <link rel="alternate" hreflang="ja" href="https://biwadb.com/ja/vs/obsidian" />
+    <link rel="alternate" hreflang="ko" href="https://biwadb.com/ko/vs/obsidian" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://biwadb.com/zh/vs/obsidian" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://biwadb.com/zh-hant/vs/obsidian" />
+    <link rel="alternate" hreflang="ar" href="https://biwadb.com/ar/vs/obsidian" />
+    <link rel="alternate" hreflang="hi" href="https://biwadb.com/hi/vs/obsidian" />
+    <link rel="alternate" hreflang="ru" href="https://biwadb.com/ru/vs/obsidian" />
+    <link rel="alternate" hreflang="nl" href="https://biwadb.com/nl/vs/obsidian" />
+    <link rel="alternate" hreflang="pl" href="https://biwadb.com/pl/vs/obsidian" />
+    <link rel="alternate" hreflang="tr" href="https://biwadb.com/tr/vs/obsidian" />
+    <link rel="alternate" hreflang="vi" href="https://biwadb.com/vi/vs/obsidian" />
+    <link rel="alternate" hreflang="th" href="https://biwadb.com/th/vs/obsidian" />
+    <link rel="alternate" hreflang="id" href="https://biwadb.com/id/vs/obsidian" />
+    <link rel="alternate" hreflang="he" href="https://biwadb.com/he/vs/obsidian" />
+    <link rel="alternate" hreflang="uk" href="https://biwadb.com/uk/vs/obsidian" />
+    <link rel="alternate" hreflang="sv" href="https://biwadb.com/sv/vs/obsidian" />
+    <link rel="alternate" hreflang="et" href="https://biwadb.com/et/vs/obsidian" />
+    <link rel="alternate" hreflang="bn" href="https://biwadb.com/bn/vs/obsidian" />
+    <link rel="alternate" hreflang="ur" href="https://biwadb.com/ur/vs/obsidian" />
+    <link rel="alternate" hreflang="pcm" href="https://biwadb.com/pcm/vs/obsidian" />
+    <link rel="alternate" hreflang="mr" href="https://biwadb.com/mr/vs/obsidian" />
+    <link rel="alternate" hreflang="te" href="https://biwadb.com/te/vs/obsidian" />
+    <link rel="alternate" hreflang="ha" href="https://biwadb.com/ha/vs/obsidian" />
+    <link rel="alternate" hreflang="pa" href="https://biwadb.com/pa/vs/obsidian" />
+    <link rel="alternate" hreflang="sw" href="https://biwadb.com/sw/vs/obsidian" />
+    <link rel="alternate" hreflang="tl" href="https://biwadb.com/tl/vs/obsidian" />
+    <link rel="alternate" hreflang="ta" href="https://biwadb.com/ta/vs/obsidian" />
+    <link rel="alternate" hreflang="fa" href="https://biwadb.com/fa/vs/obsidian" />
+    <link rel="alternate" hreflang="gu" href="https://biwadb.com/gu/vs/obsidian" />
+    <link rel="alternate" hreflang="ro" href="https://biwadb.com/ro/vs/obsidian" />
+    <link rel="alternate" hreflang="ceb" href="https://biwadb.com/ceb/vs/obsidian" />
+    <link rel="alternate" hreflang="or" href="https://biwadb.com/or/vs/obsidian" />
+    <link rel="alternate" hreflang="my" href="https://biwadb.com/my/vs/obsidian" />
+    <link rel="alternate" hreflang="zu" href="https://biwadb.com/zu/vs/obsidian" />
+    <link rel="alternate" hreflang="x-default" href="https://biwadb.com/vs/obsidian" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://biwadb.com/ja/vs/obsidian" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta property="og:title" content="Biwa DB と Obsidian の比較：メモの暗号化とフィールド" />
+    <meta property="og:description" content="Obsidian はメモをプレーンテキストの Markdown ファイルとして保存します。Biwa DB は端末上でメモを暗号化し、メモの中のフィールドを名前、日付、金額で検索します。" />
+    <meta property="og:image" content="https://biwadb.com/screenshots/hero-workspace-dark.png" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Biwa DB と Obsidian の比較：メモの暗号化とフィールド" />
+    <meta name="twitter:description" content="Obsidian はメモをプレーンテキストの Markdown ファイルとして保存します。Biwa DB は端末上でメモを暗号化し、メモの中のフィールドを名前、日付、金額で検索します。" />
+    <meta name="twitter:image" content="https://biwadb.com/screenshots/hero-workspace-dark.png" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="/assets/vsObsidian-A92SWRDi.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/Navbar-Cg3aZwLT.js">
+    <link rel="modulepreload" crossorigin href="/assets/demoFields-CHxFhcTh.js">
+    <link rel="modulepreload" crossorigin href="/assets/formatDate-DhYomURa.js">
+    <link rel="modulepreload" crossorigin href="/assets/searchHighlight-CBJEu4kk.js">
+    <link rel="modulepreload" crossorigin href="/assets/BiwaQueryCode-DtZguGRV.js">
+    <link rel="modulepreload" crossorigin href="/assets/ComparisonPage-DSmCggFd.js">
+    <link rel="modulepreload" crossorigin href="/assets/FeatureMoviePlayer-D5qAGYDG.js">
+    <link rel="stylesheet" crossorigin href="/assets/Navbar-BIzlzYPB.css">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://biwadb.com/#organization","name":"Biwa DB","url":"https://biwadb.com/","logo":"https://biwadb.com/icon.png","sameAs":["https://github.com/BiwaAnalytics"],"founder":{"@type":"Person","name":"Eric Sites","sameAs":["https://www.linkedin.com/in/ericsites/"]}},{"@type":"FAQPage","@id":"https://biwadb.com/ja/vs/obsidian#faq","url":"https://biwadb.com/ja/vs/obsidian","inLanguage":"ja","mainEntity":[{"@type":"Question","name":"Obsidian はメモを暗号化しますか？","acceptedAnswer":{"@type":"Answer","text":"端末上では暗号化しません。Obsidian のヘルプページには、ローカルのボールトは暗号化しないと書かれています。同期する場合、Obsidian Sync は初期設定で AES-256 のエンドツーエンド暗号化を使用します。"}},{"@type":"Question","name":"Obsidian のボールトを Biwa DB にインポートできますか？","acceptedAnswer":{"@type":"Answer","text":"はい。ボールトのフォルダをインポートすると、各 Markdown ファイルがメモになり、サブフォルダも維持されます。プロパティは検索できるフィールドになります。メモ間のリンクはプレーンテキストとして残り、Obsidian のプラグインと Bases のビューは引き継がれません。"}},{"@type":"Question","name":"メモを Markdown で取り出せますか？","acceptedAnswer":{"@type":"Answer","text":"はい。メモはいつでも個別の Markdown ファイルとしてエクスポートできます。エクスポートは無料版にも含まれます。"}},{"@type":"Question","name":"Biwa DB の価格はいくらですか？","acceptedAnswer":{"@type":"Answer","text":"Biwa DB Pro は$79.99の買い切り、または14日間の無料トライアル後に$39.99/年です。Mac、iPhone、iPad では、無料プランでデータベース一つと文書100件までを利用できます。Obsidian のアプリ自体は無料です。"}}]}]}</script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript><main style="max-width:760px;margin:48px auto;padding:0 20px;font-family:-apple-system,sans-serif;color:#f1f5f9;background:#040814"><h1>ディスク上のメモを暗号化する、Obsidian の代わりになるアプリ</h1><p>どちらのアプリも、メモをお使いの端末に保存します。Obsidian はプレーンテキストの Markdown ファイルとして保存します。Biwa DB は暗号化されたボールトに保存し、顧客、日付、報酬など、メモの中の細かな情報を検索できます。</p><h2>ひと目でわかる比較</h2><ul><li>メモの保存場所<br />Biwa DB: 端末上の暗号化されたボールト<br />Obsidian: 端末上のフォルダに置かれたプレーンテキストの Markdown ファイル</li><li>端末上での暗号化<br />Biwa DB: AES-256-GCM、常に有効<br />Obsidian: なし。Obsidian Sync は初期設定でエンドツーエンド暗号化</li><li>フィールド<br />Biwa DB: メモの中のどこにでも<br />Obsidian: メモの先頭にあるプロパティ</li><li>標準搭載の検索<br />Biwa DB: メモと、添付した PDF 内のテキスト<br />Obsidian: メモとキャンバス</li><li>価格<br />Biwa DB: $79.99の買い切り、または$39.99/年<br />Obsidian: アプリは無料。Sync は$4/月（年払い）</li><li>無料プラン<br />Biwa DB: データベース一つ、文書は100件まで<br />Obsidian: アプリは無料</li></ul><p>Biwa DB の価格はどのプラットフォームでも同じで、一度購入すればすべてのプラットフォームで使えます。 ベータテスト期間中は、このサイトのインストーラーに Pro の全機能が無料で含まれています。</p><h2>同期するときだけでなく、端末上でも暗号化</h2><p>Biwa DB はすべての文書、添付ファイル、検索インデックスを AES-256-GCM で暗号化します。誰かがノートパソコンからボールトのファイルをコピーしても、鍵がなければ、情報源、顧客、案件のメモを読むことはできません。</p><p>Obsidian はメモをプレーンテキストで保存するため、フォルダを開ける人なら誰でも読めます。Obsidian のヘルプページには、ローカルのボールトは暗号化しないと書かれています。Obsidian Sync は初期設定でエンドツーエンド暗号化を使用します。</p><h2>メモの中のどこにでもフィールドを書ける</h2><p>ページの途中に Client:、Region:、Fee: と入力すると、Biwa DB はフィールドとして扱います。先に表を設計する必要はなく、同じフィールドを一つのメモの中で複数回使えます。</p><p>Obsidian はプロパティを各メモの先頭のブロックにまとめます。Bases 機能を使うと、プロパティを表で絞り込み、並べ替え、合計できます。</p><h2>一つの検索でメモが表になる例</h2><p>この検索は、25,000を超える報酬をすべて見つけ、その横に顧客と地域を表示します。最後のステップで、地域ごとに報酬を合計します。</p><h2>どちらが合っていますか？</h2><p>セカンドブレインに、暗号化したままにしておきたい名前、情報源、金額、日付が含まれていて、それをデータベースのように検索したいなら、Biwa DB をお選びください。</p><p>無料のアプリ、どのテキストエディタでも開けるプレーンなファイル、コミュニティプラグインを求めるなら、Obsidian をお選びください。</p><h2>クイックアンサー</h2><h3>Obsidian はメモを暗号化しますか？</h3><p>端末上では暗号化しません。Obsidian のヘルプページには、ローカルのボールトは暗号化しないと書かれています。同期する場合、Obsidian Sync は初期設定で AES-256 のエンドツーエンド暗号化を使用します。</p><h3>Obsidian のボールトを Biwa DB にインポートできますか？</h3><p>はい。ボールトのフォルダをインポートすると、各 Markdown ファイルがメモになり、サブフォルダも維持されます。プロパティは検索できるフィールドになります。メモ間のリンクはプレーンテキストとして残り、Obsidian のプラグインと Bases のビューは引き継がれません。</p><h3>メモを Markdown で取り出せますか？</h3><p>はい。メモはいつでも個別の Markdown ファイルとしてエクスポートできます。エクスポートは無料版にも含まれます。</p><h3>Biwa DB の価格はいくらですか？</h3><p>Biwa DB Pro は$79.99の買い切り、または14日間の無料トライアル後に$39.99/年です。Mac、iPhone、iPad では、無料プランでデータベース一つと文書100件までを利用できます。Obsidian のアプリ自体は無料です。</p></main></noscript>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "211cddab941f4bd4ace7b5074bd33ddc"}'></script><!-- End Cloudflare Web Analytics -->
+  </body>
+</html>

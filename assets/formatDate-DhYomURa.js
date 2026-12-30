@@ -1,0 +1,1 @@
+function o(t,e){if(Intl.DateTimeFormat.supportedLocalesOf(e).length===0)return t;const n=new Intl.DateTimeFormat(e,{dateStyle:"long",timeZone:"UTC"}).format(new Date(t));return/M\d\d/.test(n)?t:n}export{o as f};
